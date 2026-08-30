@@ -8,7 +8,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## REG10 Cursushandleiding
 
-[Cursushandleiding REG10 studiejaar 2025-2026](REG11_cursushandleiding.pdf)
+[Cursushandleiding REG11 studiejaar 2026-2027](REG11_cursushandleiding.pdf)
 
 ## Pre-lecture video's
 Video's die extra achtergrondinformatie voor een bepaalde les behandelen.
