@@ -8,11 +8,11 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## REG10 Cursushandleiding
 
-[Cursushandleiding REG10 studiejaar 2025-2026](REG10_cursushandleiding.pdf)
+[Cursushandleiding REG10 studiejaar 2025-2026](REG11_cursushandleiding.pdf)
 
 ## Pre-lecture video's
 Video's die extra achtergrondinformatie voor een bepaalde les behandelen.
-Ze zijn bedoeld om even weer wat kennis naar naar boven te halen ;-)
+Ze zijn bedoeld om even weer wat kennis naar boven te halen ;-)
 
 | Video | Welke les? |
 |---|---|
@@ -91,7 +91,6 @@ Deze worden via Brightspace bekend gemaakt in het tweede kwartaal.
 ## Handleiding Matlab Simulink
 [Handleiding Matlab Simulink](matlab/Matlab_Simulink_handleiding.pdf)
 
-***nieuw***
 [Handleiding RLtool (openen met acrobat)](matlab/FPE8e_rltool_tutorial.pdf)
 
 ## Kennisclips voorkennis Wiskunde
