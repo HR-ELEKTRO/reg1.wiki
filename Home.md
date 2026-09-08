@@ -6,9 +6,9 @@ In deze repository zijn de cursushandleiding, de presentaties, uitwerkingen van 
 Let op: tijdens de collegeweken kunnen er nog labopdrachten en uitwerkingen toegevoegd c.q. gewijzigd worden. Check dus iedere week even opnieuw of er nog wijzigingen zijn. 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/reg1/issues) aan.
 
-## REG10 Cursushandleiding
+## REG1 Cursushandleiding
 
-[Cursushandleiding REG11 studiejaar 2026-2027](REG11_cursushandleiding.pdf)
+[Cursushandleiding REG1 studiejaar 2026-2027](REG11_cursushandleiding.pdf)
 
 ## Pre-lecture video's
 Video's die extra achtergrondinformatie voor een bepaalde les behandelen.
