@@ -32,8 +32,8 @@ Ze zijn bedoeld om even weer wat kennis naar boven te halen ;-)
 
 ## Formuleblad
 
-[Formuleblad DT1](Formuleblad/formuleblad_REG10_T1.pdf) 
-[Formuleblad DT2](Formuleblad/formuleblad_REG10_T2.pdf) 
+[Formuleblad DT1](Formuleblad/formuleblad_REG10_T1.pdf)
+[Formuleblad DT2](Formuleblad/formuleblad_REG10_T2.pdf)
 
 ## Hand-outs van presentaties OP1
 
@@ -68,9 +68,9 @@ Hier staan de hand-outs van de presentaties die tijdens het college gebruikt wor
 
 Voor de boost converter zijn er twee simulaties gemaakt. Een simulatie om inschakelverschijnselen (Engels: transiënts) te simuleren en een simulatie voor de bode plot van de boost converter en boostconverter met PID regelaar. Je kunt de simulaties runnen in LTSpice.
 
-[Simulatie transiënt](simulaties\Boost_converter_bode_plot.asc)
+[Simulatie transiënt](simulaties/Boost_converter_bode_plot.asc)
 
-[Simulatie bode plot](simulaties\Boost_converter_transient.asc)
+[Simulatie bode plot](simulaties/Boost_converter_transient.asc)
 
 ## Opdrachten Practicum
 
