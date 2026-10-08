@@ -66,11 +66,9 @@ Hier staan de hand-outs van de presentaties die tijdens het college gebruikt wor
 
 ## Simulatie boost converter met PID controller
 
-Voor de boost converter zijn er twee simulaties gemaakt. Een simulatie om inschakelverschijnselen (Engels: transiënts) te simuleren en een simulatie voor de bode plot van de boost converter en boostconverter met PID regelaar. Je kunt de simulaties runnen in LTSpice.
+Voor de boost converter zijn er twee simulaties gemaakt. Een simulatie om inschakelverschijnselen (Engels: transiënts) te simuleren en een simulatie voor de bode plot van de boost converter en boost converter met PID regelaar. Je kunt de simulaties runnen in LTSpice. De simulaties werken direct. Pas vooral de parameters aan om te zien wat de effecten zijn om de regelprestatie ;-).
 
-[Simulatie transiënt](simulaties/Boost_converter_bode_plot.asc)
-
-[Simulatie bode plot](simulaties/Boost_converter_transient.asc)
+[Simulatie boost converter](simulaties/Boost_converter.zip)
 
 ## Opdrachten Practicum
 
