@@ -64,11 +64,13 @@ Hier staan de hand-outs van de presentaties die tijdens het college gebruikt wor
 | [Presentatie week 7](presentaties/week2_7.pdf)             | State-space                 | [Opgaven week 7](opgaven/week2_7_opdrachten.pdf) | [Antwoorden week 7](opgaven/week2_7_antwoorden.pdf) |
 | [Presentatie week 7 Bonus](presentaties/week2_7_bonus.pdf) | State-space (Bonus)         | nvt                                             | nvt                                                |
 
-## Simulatie boost converter met PID controller
+## Simulatie boost converter
 
-Voor de boost converter zijn er twee simulaties gemaakt. Een simulatie om inschakelverschijnselen (Engels: transiënts) te simuleren en een simulatie voor de bode plot van de boost converter en boost converter met PID regelaar. Je kunt de simulaties runnen in LTSpice. De simulaties werken direct. Pas vooral de parameters aan om te zien wat de effecten zijn om de regelprestatie ;-).
+De boost converter is een voorbeeld van een systeem welke geregeld kan worden. Hier zijn twee soorten regelaars gemaakt. Eent met klassieke regeltechnieken (PID) en een met moderne regeltechnieken (state-space). De simulaties werken direct. Pas vooral de parameters aan om te zien wat de effecten zijn op de regelprestatie ;-).
 
-[Simulatie boost converter](simulaties/Boost_converter.zip)
+[Simulatie boost converter met PID regelaar](simulaties/Boost_converter.zip)
+
+[Simulatie boost converter met state-space (LQI) regelaar](simulaties/Boost_converter_LQI.zip)
 
 ## Opdrachten Practicum
 
