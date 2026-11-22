@@ -66,7 +66,7 @@ Hier staan de hand-outs van de presentaties die tijdens het college gebruikt wor
 
 ## Simulatie boost converter
 
-De boost converter is een voorbeeld van een systeem welke geregeld kan worden. Hier zijn twee soorten regelaars gemaakt. Eent met klassieke regeltechnieken (PID) en een met moderne regeltechnieken (state-space). De simulaties werken direct. Pas vooral de parameters aan om te zien wat de effecten zijn op de regelprestatie ;-).
+De boost converter is een voorbeeld van een systeem welke geregeld kan worden. In de simulaties zijn twee soorten regelaars gebruikt. Een met klassieke regeltechnieken (PID) en een met moderne regeltechnieken (state-space). De simulaties werken direct met LTSpice en Python. Pas vooral de parameters aan om te zien wat de effecten zijn op de regelprestatie ;-).
 
 [Simulatie boost converter met PID regelaar](simulaties/Boost_converter.zip)
 
