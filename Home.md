@@ -76,7 +76,7 @@ De boost converter is een voorbeeld van een systeem welke geregeld kan worden. I
 
 Deze worden via Brightspace bekend gemaakt in het tweede kwartaal.
 
-## Oude Tentamens T1 & T2
+## Tentamens T1 & T2
 
 | Tentamen                                                       |
 | -------------------------------------------------------------- |
@@ -87,7 +87,7 @@ Deze worden via Brightspace bekend gemaakt in het tweede kwartaal.
 | [2024 Deeltoets 1](toetsen/T1_2024_ELEREG10.pdf)                |
 | [2025 Deeltoets 2](toetsen/T2_2025_ELEREG10.pdf)                |
 
-## Oude Proeftoets
+## Proeftoetsen
 
 | Pdf                                                                                            | Opmerkingen en verwijzingen      |
 | ---------------------------------------------------------------------------------------------- | -------------------------------- |
